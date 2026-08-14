@@ -1,0 +1,10 @@
+# requirements_local.txt — 로컬 개발 환경 (Python 3.11 기준)
+# 평가 서버와 버전을 최대한 일치: torch 2.7.1+cu128, transformers 4.46.3
+# ※ torch는 CUDA 인덱스가 필요해 install_env.ps1에서 별도 설치합니다.
+#    (pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu128)
+
+transformers==4.46.3
+numpy
+scikit-learn==1.8.0
+lightgbm
+joblib==1.5.3
