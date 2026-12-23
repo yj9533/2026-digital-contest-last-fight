@@ -1,5 +1,9 @@
 # 마지막승부 - AI Agent 다음 행동 예측 모델
 
+> 2026 디지털경진대회 AI 부문 · 팀 프로젝트  
+> 내 역할: 팀장 · 기획서 작성 · 코드 저장소 운영  
+> 기술: Python · LightGBM · klue/roberta-large · PyTorch
+
 ## 1. 프로젝트 개요 (Overview)
 
 AI Agent가 세션 내에서 작업을 수행하는 과정에서 **다음에 어떤 행동(Action)을 수행할지 예측하는 다중 분류 모델**입니다.
